@@ -1,0 +1,4 @@
+@jerusalem_muni_HostAddress = http://localhost:5232 
+
+GET {{jerusalem_muni_HostAddress}}/residents/ 
+Accept: application/json ### 
